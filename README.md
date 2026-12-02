@@ -10,9 +10,10 @@
 [![Licencia: GPL-3.0](https://img.shields.io/github/license/Kisnov/Uploadrr-EMU)](LICENSE)
 
 > [!IMPORTANT]
-> **Este repositorio está archivado.** Uploadrr-EMU vive ahora en la carpeta
-> [`uploadrr-emu/`](https://github.com/Kisnov/eMuwarr/tree/dev/uploadrr-emu) de
-> [Kisnov/eMuwarr](https://github.com/Kisnov/eMuwarr), con todo su historial. Los issues y los PR van allí.
+> **Este repositorio está archivado.** Uploadrr-EMU vive ahora en
+> [Kisnov/eMuwarr](https://github.com/Kisnov/eMuwarr), con todo su historial, y se llama **Uploadrr**: ya no sube
+> solo a eMuwarez. Está en la carpeta [`uploadrr/`](https://github.com/Kisnov/eMuwarr/tree/dev/uploadrr). Los issues
+> y los PR van allí.
 
 Derivado de [Uploadrr](https://codeberg.org/CvT/Uploadrr) y dedicado a subir a **eMuwarez**,
 un tracker UNIT3D (clave `EMU`). Prepara la subida (mediainfo, capturas, descripción, `.torrent`), busca duplicados,
